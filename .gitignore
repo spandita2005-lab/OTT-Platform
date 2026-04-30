@@ -1,0 +1,13 @@
+# Eclipse 
+.metadata/
+# Logs
+* .log
+# Build folders
+target/
+build/
+# Node
+node_modules/
+# OS files
+.DS_Store
+Thumbs.db
+*.mp4
